@@ -110,25 +110,31 @@ Errors always use the `ErrorResponse` format:
 Screenshots are stored in the `screenshots/` folder.
 
 ### TC-01 – Swagger UI
-![TC-01](screenshots/tc01.png)
+![TC-01](screenshots/TC-01.png)
 
 ### TC-02 – GET customers
-![TC-02](screenshots/tc02.png)
+![TC-02](screenshots/TC-02.png)
 
 ### TC-03 – POST customer
-![TC-03](screenshots/tc03.png)
+![TC-03](screenshots/TC-03.png)
 
 ### TC-04 – PUT customer
-![TC-04](screenshots/tc04.png)
+![TC-04](screenshots/TC-04.png)
 
 ### TC-05 – GET products by category
-![TC-05](screenshots/tc05.png)
+![TC-05](screenshots/TC-05.png)
 
 ### TC-06 – POST invalid product
-![TC-06](screenshots/tc06.png)
+![TC-06](screenshots/TC-06.png)
 
 ### TC-07 – POST order
-![TC-07](screenshots/tc07.png)
+![TC-07](screenshots/TC-07.png)
 
 ### TC-08 – POST order with unknown customer
-![TC-08](screenshots/tc08.png)
+![TC-08](screenshots/TC-08.png)
+
+## Swagger UI Try it out
+
+TC-07 (`POST /orders`) run from Swagger UI with **Try it out**:
+
+![Swagger UI Try it out – TC-07](screenshots/swagger-tc07.png)
