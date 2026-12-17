@@ -1,0 +1,28 @@
+{
+  "name": "lab04-swagger-openapi-yaml",
+  "version": "1.0.0",
+  "description": "Lab 04 - OpenAPI 3.0 (YAML) & Swagger UI with Express + TypeScript",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0",
+    "swagger-ui-express": "^5.0.1",
+    "yamljs": "^0.3.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "@types/swagger-ui-express": "^4.1.8",
+    "@types/yamljs": "^0.2.34",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  }
+}
