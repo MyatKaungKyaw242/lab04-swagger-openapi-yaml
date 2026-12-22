@@ -135,6 +135,30 @@ Screenshots are stored in the `screenshots/` folder.
 
 ## Swagger UI Try it out
 
+TC-02 (`GET /customers`) run from Swagger UI with **Try it out**:
+
+![Swagger UI Try it out – TC-02](screenshots/swagger-tc02.png)
+
+TC-03 (`POST /customers`) run from Swagger UI with **Try it out**:
+
+![Swagger UI Try it out – TC-03](screenshots/swagger-tc03.png)
+
+TC-04 (`PUT /customers/1`) run from Swagger UI with **Try it out**:
+
+![Swagger UI Try it out – TC-04](screenshots/swagger-tc04.png)
+
+TC-05 (`GET /products?category=Peripherals`) run from Swagger UI with **Try it out**:
+
+![Swagger UI Try it out – TC-05](screenshots/swagger-tc05.png)
+
+TC-06 (`POST /products`) run from Swagger UI with **Try it out**:
+
+![Swagger UI Try it out – TC-06](screenshots/swagger-tc06.png)
+
 TC-07 (`POST /orders`) run from Swagger UI with **Try it out**:
 
 ![Swagger UI Try it out – TC-07](screenshots/swagger-tc07.png)
+
+TC-08 (`POST /orders`) run from Swagger UI with **Try it out**:
+
+![Swagger UI Try it out – TC-08](screenshots/swagger-tc08.png)
